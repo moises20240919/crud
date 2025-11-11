@@ -1,0 +1,26 @@
+[
+    {
+        "codigo": "021",
+        "nome": "Camiseta",
+        "quantidade": 0,
+        "valor": 0
+    },
+    {
+        "codigo": "021",
+        "nome": "Camiseta",
+        "quantidade": 0,
+        "valor": 0
+    },
+    {
+        "codigo": "011",
+        "nome": "novoproduto",
+        "quantidade": 50,
+        "valor": 150
+    },
+    {
+        "codigo": "088",
+        "nome": "produtao",
+        "quantidade": 0,
+        "valor": 0
+    }
+]
